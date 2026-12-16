@@ -1,0 +1,4 @@
+Create one vocabulary flashcard as JSON.
+Return exactly: {"word":"...", "meaning_used":"...", "example_sentences":["...","..."], "synonyms":["..."], "antonyms":["..."]}
+Use only the meaning supplied in the CSV. Write exactly two sentences. Report the meaning used.
+Return synonyms and antonyms as JSON arrays. Do not invent another meaning.

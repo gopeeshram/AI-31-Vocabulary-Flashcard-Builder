@@ -1,0 +1,3 @@
+Create fill-in-the-blank questions from only the supplied word/meaning rows.
+Return JSON: {"questions":[{"sentence":"...","answer":"exact supplied word","hint":"..."}]}
+Each answer must exactly match a supplied word and the sentence must reflect its supplied meaning.
